@@ -1,0 +1,121 @@
+---
+export interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = '专注光伏储能的独立保险经纪人——不卖设备、不做工程，只为你的电站构建保能。' } = Astro.props;
+
+const currentPath = Astro.url.pathname;
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <title>{title}</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/" class="nav-logo">
+        <span class="logo-main">光储保能</span>
+        <span class="logo-sub">明亚保险经纪 · 新能源领域</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/investors" class={currentPath.startsWith('/investors') ? 'active' : ''}>给投资方</a></li>
+        <li><a href="/partners" class={currentPath.startsWith('/partners') ? 'active' : ''}>给工程方</a></li>
+        <li><a href="/insights" class={currentPath.startsWith('/insights') ? 'active' : ''}>洞察与案例</a></li>
+        <li><a href="/about" class={currentPath.startsWith('/about') ? 'active' : ''}>关于我</a></li>
+      </ul>
+      <a href="/contact" class="nav-cta">预约咨询</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 页面主体 -->
+  <slot />
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- 品牌信息 -->
+        <div class="footer-brand">
+          <h3>光储保能</h3>
+          <p>专注光伏储能的独立保险经纪人</p>
+          <p class="footer-legal">明亚保险经纪股份有限公司</p>
+        </div>
+        <!-- 服务入口 -->
+        <div class="footer-col">
+          <h4>服务对象</h4>
+          <ul>
+            <li><a href="/investors">资方与业主</a></li>
+            <li><a href="/partners">EPC与渠道</a></li>
+          </ul>
+        </div>
+        <!-- 洞察 -->
+        <div class="footer-col">
+          <h4>洞察内容</h4>
+          <ul>
+            <li><a href="/insights">事故尸检报告</a></li>
+            <li><a href="/insights">行业风控观察</a></li>
+          </ul>
+        </div>
+        <!-- 联系 -->
+        <div class="footer-col">
+          <h4>联系</h4>
+          <ul>
+            <li><a href="/about">关于我</a></li>
+            <li><a href="/contact">预约咨询</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 光储保能. 版权所有.</span>
+        <span>独立第三方 · 不卖设备 · 不做工程</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 导航栏滚动效果
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 20) {
+        navbar?.classList.add('scrolled');
+      } else {
+        navbar?.classList.remove('scrolled');
+      }
+    });
+
+    // 移动端汉堡菜单
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle?.addEventListener('click', () => {
+      navLinks?.classList.toggle('open');
+      menuToggle?.classList.toggle('open');
+    });
+
+    // FAQ 手风琴效果 (如果在页面中有的话)
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', () => {
+        const item = question.parentElement;
+        item?.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
+
+<style is:global>
+  @import '../styles/global.css';
+</style>

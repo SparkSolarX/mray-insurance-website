@@ -1,0 +1,221 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="关于我 - 光储保能" description="从内容创作到光伏供应链到保险经纪——一个跨界实战派的故事。">
+  
+  <!-- Section 1: 个人 Hero -->
+  <section class="hero" style="min-height: 60vh;">
+    <div class="hero-orb hero-orb--1"></div>
+    <div class="container">
+      <div class="comparison" style="align-items: center; margin-top: 40px;">
+        <div class="comparison-col animate-in">
+          <div class="tag tag--accent" style="margin-bottom: 24px;">跨界实战派</div>
+          <h1 style="margin-bottom: 12px;">[你的姓名]</h1>
+          <h3 style="color: var(--color-accent); margin-bottom: 24px; font-weight: 500;">明亚保险经纪人 · 光储保能创始人</h3>
+          
+          <p style="color: var(--color-text-secondary); margin-bottom: 32px; font-size: 1.1rem; line-height: 1.8;">
+            从内容创作到光伏供应链，从太阳能出口到保险经纪——<br/>
+            不是因为我什么都想做，而是每一步都把我推向了同一个方向：<br/>
+            在一个充满信息不对称的行业里，成为那个让所有人都能放心交易的人。
+          </p>
+        </div>
+        
+        <div class="comparison-col animate-in" style="animation-delay: 0.2s; display: flex; flex-direction: column; align-items: center;">
+          <div style="width: 280px; height: 280px; border-radius: 50%; background: var(--color-primary-surface); border: 2px solid var(--color-accent); margin-bottom: 24px; display: flex; align-items: center; justify-content: center; font-size: 6rem; color: var(--color-text-muted); overflow: hidden; box-shadow: 0 0 30px rgba(212, 168, 83, 0.2);">
+            <img src="/images/professional_avatar_1782635143359.png" alt="个人头像" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          
+          <div style="background: var(--color-card-bg); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 20px; width: 100%; max-width: 320px; backdrop-filter: blur(10px);">
+            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+              <span>📍</span>
+              <span style="color: var(--color-text-secondary); font-size: 0.95rem;">苏州</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+              <span>🏢</span>
+              <span style="color: var(--color-text-secondary); font-size: 0.95rem;">明亚保险经纪股份有限公司</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+              <span>🎯</span>
+              <span style="color: var(--color-text-secondary); font-size: 0.95rem;">专注领域：光伏 · 储能 · 新能源</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 12px;">
+              <span>📜</span>
+              <span style="color: var(--color-text-secondary); font-size: 0.95rem;">执业证号：[待填写]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: 我的故事（时间线叙事） -->
+  <section class="section" style="background: var(--color-primary-light);">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--accent section-tag">一段不太寻常的路</div>
+        <h2>为什么一个做内容的人，跑去做了光伏保险？</h2>
+      </div>
+      
+      <div class="timeline animate-in" style="max-width: 800px; margin: 0 auto;">
+        
+        <!-- 节点 1 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <span class="timeline-time">影视内容时期</span>
+          <div class="timeline-content">
+            <h3 style="margin-bottom: 16px;">起点：做内容的人</h3>
+            <p style="color: var(--color-text-secondary); margin-bottom: 16px;">
+              我最早是做影视内容的，创立了觅睿影业。在那个阶段我学到了一个至今受用的能力——把复杂的东西讲成人话。
+            </p>
+            <p style="color: var(--color-text-secondary); margin-bottom: 0;">
+              后来离开了影视行业。原因不重要，重要的是——我带着"会讲故事"这个技能，进入了一个完全不同的世界。
+            </p>
+          </div>
+        </div>
+        
+        <!-- 节点 2 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <span class="timeline-time">光伏供应链时期</span>
+          <div class="timeline-content">
+            <h3 style="margin-bottom: 16px;">转折：进入光伏行业</h3>
+            <p style="color: var(--color-text-secondary); margin-bottom: 16px;">
+              我创立了觅睿供应链，做太阳能硬件出口。在这个过程中，我接触了大量光伏项目的全链条——从组件选型到逆变器配置，从EPC施工到并网验收。
+            </p>
+            <p style="color: var(--color-text-secondary); margin-bottom: 16px;">
+              我看到了太多的"翻车现场"：EPC偷工减料、设备以次充好、发电量远不及预期。但最让我震惊的不是这些问题本身，而是——<strong style="color: var(--color-text);">出了问题之后，没有人兜底。</strong>
+            </p>
+            <p style="color: var(--color-text-secondary); margin-bottom: 0; padding-left: 16px; border-left: 2px solid var(--color-border);">
+              业主找EPC，EPC说"过了质保期"；<br/>
+              找设备商，设备商说"施工问题不归我"；<br/>
+              找保险公司，保险公司说"你这个情况属于免责条款"。<br/><br/>
+              所有人都在踢皮球，最后买单的永远是业主。
+            </p>
+          </div>
+        </div>
+        
+        <!-- 节点 3 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <span class="timeline-time">保险经纪时期</span>
+          <div class="timeline-content">
+            <h3 style="margin-bottom: 16px;">破局：我自己考了保险牌照</h3>
+            <p style="color: var(--color-text-secondary); margin-bottom: 16px;">
+              我发现这个行业的问题根源不是技术，是信任结构的缺失。
+            </p>
+            <ul style="color: var(--color-text-secondary); margin-bottom: 16px; list-style: none;">
+              <li style="margin-bottom: 8px;">• 资方不信EPC，因为没有第三方验证；</li>
+              <li style="margin-bottom: 8px;">• EPC没法自证清白，因为没有中立的信用背书；</li>
+              <li style="margin-bottom: 8px;">• 保险公司不敢承保，因为没有懂行的人帮他们做风控。</li>
+            </ul>
+            <p style="color: var(--color-text-secondary); margin-bottom: 16px;">
+              每个角色各有各的难处，但缺的是同一样东西——一个站在中间、所有人都能信任的"结构性的人"。
+            </p>
+            <p style="color: var(--color-text-secondary); margin-bottom: 0;">
+              于是我做了一个决定：加入明亚保险经纪，用金融级的风控标准去审视每一个光伏储能项目。不是为了"卖保险"，而是因为——<strong style="color: var(--color-text);">保险是唯一一把所有人都认的尺子。</strong>
+            </p>
+          </div>
+        </div>
+        
+        <!-- 节点 4 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <span class="timeline-time">现在</span>
+          <div class="timeline-content" style="border-color: var(--color-accent); box-shadow: inset 0 0 20px rgba(212,168,83,0.05);">
+            <h3 style="margin-bottom: 16px; color: var(--color-accent);">使命：为行业构建"保能"</h3>
+            <p style="color: var(--color-text-secondary); margin-bottom: 16px;">现在，我把这三段经历融合在了一起：</p>
+            <ul style="color: var(--color-text-secondary); margin-bottom: 16px; list-style: none;">
+              <li style="margin-bottom: 8px;"><strong>做内容的能力</strong> → 让我能把复杂的保险条款讲成人话</li>
+              <li style="margin-bottom: 8px;"><strong>做供应链的经验</strong> → 让我真正懂光伏工程的每一个环节</li>
+              <li style="margin-bottom: 8px;"><strong>保险经纪的牌照</strong> → 让我有资格站在客户这边，在市场上帮他选最优方案</li>
+            </ul>
+            <p style="color: var(--color-text-secondary); margin-bottom: 16px;">
+              我给自己定义的角色不是"卖保险的"——我是为光伏储能行业构建"保能"的人。
+            </p>
+            <div style="background: rgba(0,0,0,0.2); padding: 16px; border-radius: var(--radius-sm); margin-bottom: 16px;">
+              <strong style="color: var(--color-text);">保能 = 识别风险的能力 + 转移风险的能力 + 恢复损失的能力。</strong>
+            </div>
+            <p style="color: var(--color-text-secondary); margin-bottom: 0;">
+              这不是一张保单能解决的事，这是一整套系统性的保护能力。而构建这个能力，就是我接下来要做的事。
+            </p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: "结构性的人"哲学 -->
+  <section class="section" style="padding: 60px 0; background-image: linear-gradient(to right, var(--color-primary) 60%, transparent), url('/images/about_story.png'); background-size: cover; background-position: right center; background-repeat: no-repeat;">
+    <div class="container">
+      <div class="blockquote animate-in" style="margin: 0; background: var(--color-primary-light); border-left-width: 6px;">
+        <div class="tag tag--accent" style="margin-bottom: 24px;">底层信念</div>
+        <h2 style="margin-bottom: 24px; font-size: 1.8rem;">催化剂不参与反应，但没有它，反应就不会发生</h2>
+        
+        <p style="color: var(--color-text-secondary); margin-bottom: 16px; font-size: 1.1rem; line-height: 1.8;">
+          中学化学讲过一种东西：它自己一点不变，却能让本来反应不起来的物质，哗一下全反应起来。这叫催化剂。
+        </p>
+        
+        <p style="color: var(--color-text-secondary); margin-bottom: 16px; font-size: 1.1rem; line-height: 1.8;">
+          我给自己的定位就是光伏储能行业里的催化剂——不卖设备、不做工程、不往局里加一分钱、不多塞一个人。只是站在那儿，原本互相提防的人开始合作，原本错位的资源开始咬合。
+        </p>
+        
+        <p style="color: var(--color-text-secondary); margin-bottom: 16px; font-size: 1.1rem; line-height: 1.8;">
+          在这个行业里，不缺聪明人，不缺技术，不缺资金。<strong style="color: var(--color-text);">缺的是那个把所有碎片捏合成整体的人。</strong>
+        </p>
+        
+        <p style="color: var(--color-text-secondary); margin-bottom: 0; font-size: 1.1rem; line-height: 1.8;">
+          这个人需要同时做到三件事：懂工程（知道什么是好项目）、懂保险（知道怎么保护好项目）、保持中立（不跟任何一方有利益冲突）。能同时满足这三个条件的人，这个行业里不多。<br/><strong style="color: var(--color-accent);">我正在成为其中一个。</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: 专业资质 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--green section-tag">专业背景</div>
+        <h2>资质与背景</h2>
+      </div>
+      
+      <div class="cards-grid animate-in" style="max-width: 800px; margin: 0 auto; grid-template-columns: 1fr;">
+        <div class="card" style="display: flex; flex-direction: column; gap: 20px;">
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <span style="font-size: 1.5rem;">🏛️</span>
+            <span style="font-size: 1.1rem; font-weight: 500;">明亚保险经纪股份有限公司 · 持牌保险经纪人</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <span style="font-size: 1.5rem;">🔋</span>
+            <span style="font-size: 1.1rem; font-weight: 500;">觅睿供应链 · 新能源硬件出口与供应链管理</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <span style="font-size: 1.5rem;">🎬</span>
+            <span style="font-size: 1.1rem; font-weight: 500;">觅睿影业 · AIGC与内容创作</span>
+          </div>
+          <div style="height: 1px; background: var(--color-border); margin: 8px 0;"></div>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <span style="font-size: 1.5rem;">📜</span>
+            <span style="font-size: 1.1rem; font-weight: 500; color: var(--color-text-secondary);">保险从业资格证书编号：[待填写]</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <span style="font-size: 1.5rem;">📜</span>
+            <span style="font-size: 1.1rem; font-weight: 500; color: var(--color-text-secondary);">其他相关资质：[待填写]</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: 底部 CTA -->
+  <section class="cta-section">
+    <div class="container animate-in">
+      <h2>聊一个项目，从一杯咖啡开始</h2>
+      <p>不管你是想给项目做体检，还是想了解保险怎么帮你签单——<br/>30分钟的对话，可能改变你看这个行业的方式。</p>
+      <a href="/contact" class="btn btn--primary" style="font-size: 1.1rem; padding: 16px 40px;">预约咨询 →</a>
+      <span class="cta-note">微信：[微信号] · 电话：[电话号码]</span>
+    </div>
+  </section>
+
+</BaseLayout>

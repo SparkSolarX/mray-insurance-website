@@ -1,0 +1,291 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="项目可保性体检 - 光储保能" description="免费为您的光伏储能项目做可保性评估。保险公司不敢保的项目，你也不该投。">
+  
+  <!-- Section 1: Hero -->
+  <section class="hero" style="min-height: 60vh; background-image: linear-gradient(to bottom, rgba(15, 29, 48, 0.6), rgba(15, 29, 48, 0.95)), url('/images/investor_hero.png'); background-size: cover; background-position: center;">
+    <div class="hero-orb hero-orb--1" style="background: rgba(212, 168, 83, 0.1);"></div>
+    <div class="container">
+      <div class="hero-content animate-in" style="margin: 0 auto; text-align: center;">
+        <div class="tag tag--accent" style="margin-bottom: 24px;">给资方与业主</div>
+        <h1>
+          投光伏项目之前<br/>
+          先问一个问题：<span style="color: var(--color-accent);">保险公司敢不敢保？</span>
+        </h1>
+        <p class="hero-desc" style="margin: 0 auto 36px; max-width: 600px;">
+          保险公司不是慈善家——它愿意承保的项目，意味着经过了金融级的风险审查。<br/>
+          我提供免费的《项目可保性体检》，用保险公司的承保标准，帮你在签合同之前看清真相。
+        </p>
+        <a href="/contact" class="btn btn--primary">免费申请项目体检 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: 你可能正在经历的 -->
+  <section class="section" style="background: var(--color-primary-light);">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--danger section-tag">真实场景</div>
+        <h2>这些坑，你可能正在踩</h2>
+        <p class="section-desc">每一个场景都来自真实案例。区别只在于——有人花了学费才知道，有人提前做了体检。</p>
+      </div>
+      
+      <div class="cards-grid">
+        <div class="card animate-in" style="animation-delay: 0.1s;">
+          <div style="font-size: 2.5rem; margin-bottom: 16px;">⚠️</div>
+          <h3>"EPC说收益率12%，到手只有6%"</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px;">
+            设计阶段的发电量预测过于乐观，实际运行后才发现——屋顶遮挡、组件衰减、运维缺失，承诺的收益被一点点吃掉。
+          </p>
+          <div style="font-size: 0.85rem; color: var(--color-danger);">缺：独立的第三方去验证EPC的技术方案</div>
+        </div>
+        
+        <div class="card animate-in" style="animation-delay: 0.2s;">
+          <div style="font-size: 2.5rem; margin-bottom: 16px;">⚠️</div>
+          <h3>"建完电站，EPC就消失了"</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px;">
+            光伏电站不是建完就完了，它要运行25年。但大量EPC干完活就走人，出了质量问题找不到人、找到人也不认。
+          </p>
+          <div style="font-size: 0.85rem; color: var(--color-danger);">缺：保险机制倒逼EPC对质量负责到底</div>
+        </div>
+        
+        <div class="card animate-in" style="animation-delay: 0.3s;">
+          <div style="font-size: 2.5rem; margin-bottom: 16px;">⚠️</div>
+          <h3>"买了保险，出了事却不赔"</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px;">
+            保单上写的"一切险"，真出事了才发现条款里全是免责。不是保险不好，是你买到了一份"看起来有用、实际上没用"的保险。
+          </p>
+          <div style="font-size: 0.85rem; color: var(--color-danger);">缺：专业保险经纪人帮你审条款、选产品</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: 解决方案——项目可保性体检 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--accent section-tag">核心服务</div>
+        <h2>项目可保性体检：用保险的标准帮你筛项目</h2>
+        <p class="section-desc" style="max-width: 800px; text-align: left; margin: 0 auto;">
+          我不评价一个项目"好不好"——我用一个更客观的标准来衡量：<strong>"保险公司愿不愿意保？"</strong><br/><br/>
+          如果一个项目连保险公司都不敢碰，你凭什么相信它能给你赚钱25年？如果一个项目轻松通过承保审核，说明它在设计、施工、设备选型上都经得起专业审视。<br/><br/>
+          这就是"保能"——不是一张保单，是一套系统性的保护能力。
+        </p>
+      </div>
+      <div class="animate-in" style="margin: 40px auto; max-width: 900px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+        <img src="/images/checkup_report.png" alt="项目可保性体检报告" style="width: 100%; display: block;" />
+      </div>
+      
+      <div class="cards-grid cards-grid--3 animate-in" style="margin-top: 60px;">
+        <div class="card" style="padding: 24px;">
+          <h3 style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 1.1rem;"><span style="font-size: 1.5rem;">📐</span> 设计方案审查</h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin: 0;">发电量预测是否合理？系统效率是否达标？设计余量是否充足？</p>
+        </div>
+        <div class="card" style="padding: 24px;">
+          <h3 style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 1.1rem;"><span style="font-size: 1.5rem;">🏗️</span> EPC资质核验</h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin: 0;">施工方有没有同等规模的项目经验？是否有过重大质量事故记录？</p>
+        </div>
+        <div class="card" style="padding: 24px;">
+          <h3 style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 1.1rem;"><span style="font-size: 1.5rem;">🔧</span> 设备选型评估</h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin: 0;">组件、逆变器、线缆、支架——每一项是否符合保险公司的可保要求？</p>
+        </div>
+        <div class="card" style="padding: 24px;">
+          <h3 style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 1.1rem;"><span style="font-size: 1.5rem;">📊</span> 财务模型验证</h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin: 0;">收益率假设是否现实？电价政策风险是否已纳入？现金流模型是否健康？</p>
+        </div>
+        <div class="card" style="padding: 24px;">
+          <h3 style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 1.1rem;"><span style="font-size: 1.5rem;">🌊</span> 自然灾害暴露</h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin: 0;">项目所在地的台风、暴雨、冰雹、盐雾等级——这些直接影响保费和承保条件。</p>
+        </div>
+        <div class="card" style="padding: 24px;">
+          <h3 style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 1.1rem;"><span style="font-size: 1.5rem;">📋</span> 合同条款风险</h3>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin: 0;">EPC合同的质保条款是否有漏洞？违约责任是否明确？退出机制是否健全？</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: 体检流程 -->
+  <section class="section" style="background: var(--color-primary-light);">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--green section-tag">简单四步</div>
+        <h2>从提交资料到拿到报告，最快 3 个工作日</h2>
+      </div>
+      
+      <div class="steps animate-in">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-title">📤 提交项目资料</div>
+          <div class="step-desc">把项目的基本信息发给我：项目地址、规模、EPC报价、设计方案（如果有）。</div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-title">🔍 保能评估</div>
+          <div class="step-desc">我用保险公司的承保标准对你的项目做全面体检。</div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-title">📋 交付体检报告</div>
+          <div class="step-desc">你会收到一份《项目可保性体检报告》——明确列出风险点和改进建议。</div>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-title">🛡️ 保险方案匹配</div>
+          <div class="step-desc">如果项目通过体检，我帮你在一百多家保险公司中匹配最优方案。</div>
+        </div>
+      </div>
+      
+      <p class="animate-in" style="text-align: center; color: var(--color-text-muted); font-size: 0.95rem; margin-top: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">
+        体检是免费的。不是因为不值钱，而是因为——<br/>
+        如果你的项目有问题，我帮你避开了一个坑，这比什么都值；<br/>
+        如果你的项目没问题，你成了我的客户，我们一起把保能配齐。<br/>
+        怎么算都是双赢。
+      </p>
+    </div>
+  </section>
+
+  <!-- Section 5: 光伏储能项目的核心保险产品 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--accent section-tag">保能工具箱</div>
+        <h2>一个完整的光伏项目，需要哪些保险？</h2>
+        <p class="section-desc">
+          大多数业主买了"一切险"就以为万事大吉了。<br/>
+          事实上，一个真正具备"保能"的项目，需要多层保险相互咬合。
+        </p>
+      </div>
+      
+      <div class="timeline animate-in">
+        <!-- 险种 1 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="tag tag--green" style="margin-bottom: 12px;">建设阶段</span>
+            <h3>工程一切险 (CAR/EAR)</h3>
+            <div style="margin: 16px 0; display: grid; gap: 8px;">
+              <div><strong style="color: var(--color-text);">什么时候用：</strong> <span style="color: var(--color-text-secondary);">从开工到竣工验收期间</span></div>
+              <div><strong style="color: var(--color-text);">保什么：</strong> <span style="color: var(--color-text-secondary);">施工过程中因自然灾害、意外事故导致的工程损失</span></div>
+              <div><strong style="color: var(--color-text);">关键提醒：</strong> <span style="color: var(--color-accent);">很多EPC会帮你买，但条款是否对你有利？免赔额多高？需要专业审核。</span></div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- 险种 2 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="tag tag--green" style="margin-bottom: 12px;">运营阶段</span>
+            <h3>财产一切险</h3>
+            <div style="margin: 16px 0; display: grid; gap: 8px;">
+              <div><strong style="color: var(--color-text);">什么时候用：</strong> <span style="color: var(--color-text-secondary);">电站并网运营后</span></div>
+              <div><strong style="color: var(--color-text);">保什么：</strong> <span style="color: var(--color-text-secondary);">自然灾害、火灾、设备故障等导致的财产损失</span></div>
+              <div><strong style="color: var(--color-text);">关键提醒：</strong> <span style="color: var(--color-accent);">光伏电站的"财产"不只是组件——逆变器、电缆、支架、箱变都要覆盖。</span></div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- 险种 3 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="tag tag--accent" style="margin-bottom: 12px;">高价值保障</span>
+            <h3>机器损坏险</h3>
+            <div style="margin: 16px 0; display: grid; gap: 8px;">
+              <div><strong style="color: var(--color-text);">什么时候用：</strong> <span style="color: var(--color-text-secondary);">运营期间</span></div>
+              <div><strong style="color: var(--color-text);">保什么：</strong> <span style="color: var(--color-text-secondary);">因设备内部原因（如短路、过热、材质缺陷）导致的损坏</span></div>
+              <div><strong style="color: var(--color-text);">关键提醒：</strong> <span style="color: var(--color-accent);">财产一切险通常不保"设备自身故障"，需要单独补充这个险种。</span></div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- 险种 4 -->
+        <div class="timeline-item">
+          <div class="timeline-marker" style="border-color: var(--color-danger);"></div>
+          <div class="timeline-content" style="border-color: var(--color-danger-dim);">
+            <span class="tag tag--danger" style="margin-bottom: 12px;">⚠️ 最容易被忽视，最关键</span>
+            <h3>营业中断险 / 停业利润损失险</h3>
+            <div style="margin: 16px 0; display: grid; gap: 8px;">
+              <div><strong style="color: var(--color-text);">什么时候用：</strong> <span style="color: var(--color-text-secondary);">因保险事故导致电站停机时</span></div>
+              <div><strong style="color: var(--color-text);">保什么：</strong> <span style="color: var(--color-text-secondary);">停机期间损失的发电收入</span></div>
+              <div><strong style="color: var(--color-text);">关键提醒：</strong> <span style="color: var(--color-danger);">一场火灾可能只烧坏了几块组件（直接损失10万），但停机3个月造成的发电收入损失可能高达200万。这个险种是"保能"体系中最核心的一环。</span></div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- 险种 5 -->
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="tag tag--green" style="margin-bottom: 12px;">合规必备</span>
+            <h3>第三者责任险</h3>
+            <div style="margin: 16px 0; display: grid; gap: 8px;">
+              <div><strong style="color: var(--color-text);">什么时候用：</strong> <span style="color: var(--color-text-secondary);">全生命周期</span></div>
+              <div><strong style="color: var(--color-text);">保什么：</strong> <span style="color: var(--color-text-secondary);">电站运营中对第三方造成的人身伤亡或财产损失</span></div>
+              <div><strong style="color: var(--color-text);">关键提醒：</strong> <span style="color: var(--color-accent);">屋顶光伏如果掉落砸到路人？地面电站如果引发火灾蔓延到邻居？这些都需要覆盖。</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="blockquote animate-in">
+        "大多数业主只买了第1和第2种，以为就够了。<br/>
+        但真正出大事的时候——营业中断险才是救命的那个。<br/>
+        因为设备可以修，但停机期间流失的收益，永远回不来。"
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: 事故尸检预告 -->
+  <section class="section" style="background: var(--color-primary-light);">
+    <div class="container">
+      <div class="comparison" style="align-items: center;">
+        <div class="comparison-col animate-in">
+          <div class="tag tag--danger section-tag">真实案例</div>
+          <h2 style="margin-bottom: 16px;">一个事故，足以打穿整个收益模型</h2>
+          <h4 style="color: var(--color-accent); margin-bottom: 24px;">组件隐裂引发火灾 → 停机3个月 → 损失200万</h4>
+          
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px;">
+            某地面电站投运仅14个月，一块被隐裂的组件在高温下引发电弧火灾。火烧了2个小时，烧毁了3个组串共120块组件。
+          </p>
+          
+          <ul style="list-style: none; margin-bottom: 24px; color: var(--color-text);">
+            <li style="margin-bottom: 12px;"><strong>直接损失：</strong>设备维修费 —— 约18万</li>
+            <li style="margin-bottom: 12px;"><strong>间接损失：</strong>停机72天 × 每天发电收入 —— 约198万</li>
+          </ul>
+          
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px;">
+            这个业主买了财产一切险，设备的18万赔到了。但198万的停业利润？——保单上没有。
+          </p>
+          
+          <div style="padding-left: 16px; border-left: 2px solid var(--color-accent); margin-bottom: 32px; font-style: italic; color: var(--color-text-muted);">
+            "如果当初做了项目可保性体检，我会在第一时间建议他加上营业中断险。18万赔了，198万也赔了。这就是'保能'和'有保险'的区别。"
+          </div>
+          
+          <a href="/insights" class="btn btn--outline">查看更多事故复盘 →</a>
+        </div>
+        
+        <div class="comparison-col animate-in" style="animation-delay: 0.2s; display: flex; justify-content: center;">
+          <div style="width: 100%; aspect-ratio: 4/3; border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid var(--color-danger-dim);">
+            <img src="/images/solar_fire_accident_1782635154092.png" alt="光伏电站火灾事故" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: 底部 CTA -->
+  <section class="cta-section">
+    <div class="container animate-in">
+      <h2>你的下一个光伏项目，值得一次免费体检</h2>
+      <p>提交基本信息，3个工作日内收到《项目可保性体检报告》。<br/>不花一分钱，但可能帮你省下一大笔学费。</p>
+      <a href="/contact" class="btn btn--primary" style="font-size: 1.1rem; padding: 16px 40px;">免费申请项目体检 →</a>
+      <span class="cta-note">也可以直接加微信聊：[微信号]</span>
+    </div>
+  </section>
+
+</BaseLayout>
