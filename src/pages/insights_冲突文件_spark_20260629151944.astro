@@ -1,0 +1,181 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="光储手术室 - 光储医保" description="真实光伏储能事故尸检报告、行业风控洞察、保险知识科普。不讲鸡汤，只讲真相。">
+  
+  <!-- Section 1: Hero -->
+  <section class="hero" style="min-height: 50vh; background-image: linear-gradient(to bottom, rgba(15, 29, 48, 0.65), rgba(15, 29, 48, 0.95)), url('/images/insights_hero.png'); background-size: cover; background-position: center;">
+    <div class="hero-orb hero-orb--1" style="background: rgba(239, 68, 68, 0.1);"></div>
+    <div class="container">
+      <div class="hero-content animate-in" style="margin: 0 auto; text-align: center;">
+        <div class="tag tag--danger" style="margin-bottom: 24px;">光储手术室</div>
+        <h1>
+          每一个事故<br/>
+          都是一堂<span style="color: var(--color-danger);">价值百万的课</span>
+        </h1>
+        <p class="hero-desc" style="margin: 0 auto 16px; max-width: 600px;">
+          我定期拆解光伏储能行业的真实事故案例、分析行业风控趋势、分享保险实操经验。<br/>
+          不讲鸡汤，只讲真相。
+        </p>
+        <p style="font-size: 0.85rem; color: var(--color-text-muted);">
+          * 所有案例均基于公开信息整理，隐去项目方真实信息。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: 内容分类导航 -->
+  <section class="section" style="background: var(--color-primary-light);">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--accent section-tag">内容矩阵</div>
+        <h2>三个栏目，三种角度</h2>
+      </div>
+      
+      <div class="cards-grid cards-grid--3 animate-in">
+        <div class="card" style="border-left: 4px solid var(--color-danger);">
+          <div style="font-size: 2.5rem; margin-bottom: 16px;">🔬</div>
+          <h3 style="margin-bottom: 12px;">事故尸检报告</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px; min-height: 80px; font-size: 0.95rem;">
+            拆解真实光伏储能事故，还原从设计到施工到运维的每一个失误环节。不是为了吓你，是为了让你知道——同样的坑，不要再踩。
+          </p>
+          <div class="tag tag--danger">案例驱动</div>
+        </div>
+        
+        <div class="card" style="border-left: 4px solid var(--color-accent);">
+          <div style="font-size: 2.5rem; margin-bottom: 16px;">📊</div>
+          <h3 style="margin-bottom: 12px;">保能观察</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px; min-height: 80px; font-size: 0.95rem;">
+            光伏储能行业的保险动态、政策变化、风控趋势。帮你理解保险不仅是兜底工具，更是行业的风向标。
+          </p>
+          <div class="tag tag--accent">趋势洞察</div>
+        </div>
+        
+        <div class="card" style="border-left: 4px solid var(--color-green);">
+          <div style="font-size: 2.5rem; margin-bottom: 16px;">🎓</div>
+          <h3 style="margin-bottom: 12px;">保能课堂</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px; min-height: 80px; font-size: 0.95rem;">
+            用人话讲解光伏保险的每一个知识点：什么是工程一切险？营业中断险到底赔什么？保险条款的"坑"怎么看？
+          </p>
+          <div class="tag tag--green">知识科普</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: 精选内容（初始占位） -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--accent section-tag">精选内容</div>
+        <h2>最新发布</h2>
+      </div>
+      
+      <div class="cards-grid animate-in" style="grid-template-columns: repeat(2, 1fr);">
+        
+        <!-- 文章卡片 1 -->
+        <article class="article-card">
+          <div style="width: 100%; aspect-ratio: 3/2; overflow: hidden; border-radius: var(--radius-sm); margin-bottom: 16px;">
+            <img src="/images/article_thumb_1.png" alt="隐裂的代价" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <div class="article-card-meta">
+            <span class="tag tag--danger">事故尸检</span>
+            <span class="article-card-date">2026.07 (待发布)</span>
+          </div>
+          <h3 class="article-card-title">隐裂的代价：一块组件如何引发200万损失</h3>
+          <p class="article-card-excerpt">
+            某地面电站投运14个月，组件隐裂引发电弧火灾。直接损失18万，但停机72天的收入损失高达198万——而业主的保单，恰恰不保这个。
+          </p>
+          <div class="article-card-footer">即将发布 · 敬请关注</div>
+        </article>
+        
+        <!-- 文章卡片 2 -->
+        <article class="article-card">
+          <div style="width: 100%; aspect-ratio: 3/2; overflow: hidden; border-radius: var(--radius-sm); margin-bottom: 16px;">
+            <img src="/images/article_thumb_2.png" alt="保险公司拒保趋势" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <div class="article-card-meta">
+            <span class="tag tag--accent">保能观察</span>
+            <span class="article-card-date">2026.07 (待发布)</span>
+          </div>
+          <h3 class="article-card-title">为什么保险公司越来越不敢保光伏电站？</h3>
+          <p class="article-card-excerpt">
+            2025年光伏工程质量事故高发，多家保险公司收紧承保条件甚至拒保。这对行业意味着什么？对你意味着什么？
+          </p>
+          <div class="article-card-footer">即将发布 · 敬请关注</div>
+        </article>
+        
+        <!-- 文章卡片 3 -->
+        <article class="article-card">
+          <div style="width: 100%; aspect-ratio: 3/2; overflow: hidden; border-radius: var(--radius-sm); margin-bottom: 16px;">
+            <img src="/images/article_thumb_3.png" alt="保险避坑指南" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <div class="article-card-meta">
+            <span class="tag tag--green">保能课堂</span>
+            <span class="article-card-date">2026.07 (待发布)</span>
+          </div>
+          <h3 class="article-card-title">光伏电站保险避坑指南：5个你一定会踩的"免责条款"</h3>
+          <p class="article-card-excerpt">
+            买了"一切险"就真的保一切？翻开条款你会发现——地面沉降免赔、渐变性损失免赔、维修期间扩大损失免赔……这些坑，你知道几个？
+          </p>
+          <div class="article-card-footer">即将发布 · 敬请关注</div>
+        </article>
+        
+        <!-- 文章卡片 4 -->
+        <article class="article-card">
+          <div style="width: 100%; aspect-ratio: 3/2; overflow: hidden; border-radius: var(--radius-sm); margin-bottom: 16px;">
+            <img src="/images/article_thumb_4.png" alt="储能电站爆炸" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+          <div class="article-card-meta">
+            <span class="tag tag--danger">事故尸检</span>
+            <span class="article-card-date">2026.08 (待发布)</span>
+          </div>
+          <h3 class="article-card-title">储能电站爆炸：从电芯热失控到整站报废的72小时</h3>
+          <p class="article-card-excerpt">
+            储能安全是悬在行业头上的达摩克利斯之剑。这个案例复盘了一起储能电站火灾的完整链条，以及保险能做什么、不能做什么。
+          </p>
+          <div class="article-card-footer">即将发布 · 敬请关注</div>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: 内容分发说明 -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container animate-in">
+      <div style="background: var(--color-primary-light); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 48px 24px; text-align: center;">
+        <h3 style="margin-bottom: 16px;">第一时间获取最新内容</h3>
+        <p style="color: var(--color-text-secondary); margin-bottom: 32px; font-size: 1.05rem;">
+          所有内容同步发布在微信公众号和视频号。<br/>关注后不错过每一篇事故尸检和行业洞察。
+        </p>
+        <div style="display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;">
+          <div style="background: var(--color-primary-surface); border: 1px solid var(--color-border); padding: 16px 24px; border-radius: var(--radius-md); display: flex; align-items: center; gap: 12px; min-width: 280px; justify-content: center;">
+            <span style="font-size: 1.5rem;">📱</span>
+            <div>
+              <div style="font-size: 0.85rem; color: var(--color-text-muted); text-align: left;">关注公众号</div>
+              <div style="font-weight: 600;">[公众号名称]</div>
+            </div>
+          </div>
+          <div style="background: var(--color-primary-surface); border: 1px solid var(--color-border); padding: 16px 24px; border-radius: var(--radius-md); display: flex; align-items: center; gap: 12px; min-width: 280px; justify-content: center;">
+            <span style="font-size: 1.5rem;">📹</span>
+            <div>
+              <div style="font-size: 0.85rem; color: var(--color-text-muted); text-align: left;">关注视频号</div>
+              <div style="font-weight: 600;">[视频号名称]</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: 底部 CTA -->
+  <section class="cta-section">
+    <div class="container animate-in">
+      <h2 style="margin-bottom: 32px;">有项目想让我帮忙"体检"？</h2>
+      <a href="/contact" class="btn btn--primary" style="font-size: 1.1rem; padding: 16px 40px;">免费申请项目体检 →</a>
+    </div>
+  </section>
+
+</BaseLayout>

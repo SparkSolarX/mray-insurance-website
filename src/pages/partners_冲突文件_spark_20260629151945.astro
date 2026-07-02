@@ -1,0 +1,207 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="签单加速器 - 光储医保" description="带着保险方案去投标，让客户选你而不是最便宜的。EPC保险赋能合作方案。">
+  
+  <!-- Section 1: Hero -->
+  <section class="hero" style="min-height: 60vh; background-image: linear-gradient(to bottom, rgba(15, 29, 48, 0.65), rgba(15, 29, 48, 0.95)), url('/images/partner_hero.png'); background-size: cover; background-position: center;">
+    <div class="hero-orb hero-orb--2" style="background: rgba(16, 185, 129, 0.1);"></div>
+    <div class="container">
+      <div class="hero-content animate-in" style="margin: 0 auto; text-align: center;">
+        <div class="tag tag--green" style="margin-bottom: 24px;">给EPC与渠道伙伴</div>
+        <h1>
+          同行都在拼价格<br/>
+          <span style="color: var(--color-green);">你该拼什么？</span>
+        </h1>
+        <p class="hero-desc" style="margin: 0 auto 36px; max-width: 600px;">
+          当你的竞争对手只能给客户一份报价单的时候，<br/>你递上的是一份带着"25年保险兜底承诺"的投标书。<br/><br/>
+          这不是多花钱，这是降维打击。
+        </p>
+        <a href="/contact" class="btn btn--green">获取签单加速方案 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: 工程方的真实处境 -->
+  <section class="section" style="background: var(--color-primary-light);">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--danger section-tag">行业现状</div>
+        <h2>你是不是也遇到了这些问题？</h2>
+        <p class="section-desc" style="max-width: 700px; text-align: left; margin: 0 auto;">
+          你做了10年的光伏工程，技术过硬、口碑不错。但这两年你发现——报价越来越低，利润越来越薄，客户越来越难伺候。<br/><br/>
+          不是你变差了，是市场变了：当所有EPC在客户眼里都"差不多"的时候，唯一能比的就是价格。价格战的终局是什么？——劣币驱逐良币，做烂项目的比做好项目的活得更好。
+        </p>
+      </div>
+      
+      <div class="cards-grid animate-in" style="margin-top: 60px;">
+        <div class="stat-card">
+          <div class="stat-value accent">87%</div>
+          <div class="stat-desc">的业主在选EPC时，最终决策因素是价格</div>
+          <div class="stat-source">来源：光伏行业调研数据</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value danger">60%</div>
+          <div class="stat-desc">的光伏项目在投运2年内出现过质量问题</div>
+          <div class="stat-source">来源：保险公司理赔数据</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value green">3倍</div>
+          <div class="stat-desc">带保险方案投标的中标溢价能力</div>
+          <div class="stat-source">对比：同等条件下，有保险vs无保险的报价接受度</div>
+        </div>
+      </div>
+      <p style="text-align: center; color: var(--color-text-muted); font-size: 0.8rem; margin-top: 16px;">* 部分数据为行业估算</p>
+    </div>
+  </section>
+
+  <!-- Section 3: 你的新武器——保险赋能投标 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--accent section-tag">签单加速器</div>
+        <h2>把保险变成你的投标杀手锏</h2>
+        <p class="section-desc">我不是来给你加成本的。我是来帮你改变游戏规则的。</p>
+      </div>
+      <div class="animate-in" style="margin: 40px auto; max-width: 1000px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+        <img src="/images/bidding_scene.png" alt="投标场景" style="width: 100%; display: block;" />
+      </div>
+      
+      <div class="comparison animate-in">
+        <div class="comparison-col comparison-before">
+          <div class="comparison-title">传统投标</div>
+          <div style="margin-bottom: 24px; color: var(--color-text);">📄 <strong>你给客户的：</strong></div>
+          <ul class="comparison-list">
+            <li>一份技术方案</li>
+            <li>一份报价单</li>
+            <li>几个案例照片</li>
+            <li>口头承诺"质保5年"</li>
+          </ul>
+          <div style="margin-bottom: 12px; color: var(--color-text);">💬 <strong>客户心里想的：</strong></div>
+          <div style="font-style: italic; color: var(--color-text-secondary); margin-bottom: 24px;">"跟其他三家也差不多，选最便宜的吧。"</div>
+          <div class="comparison-result">
+            <strong>结果：</strong>被迫降价 → 利润压缩 → 偷工减料 → 恶性循环
+          </div>
+        </div>
+        
+        <div class="comparison-col comparison-after">
+          <div class="comparison-title">保能投标</div>
+          <div style="margin-bottom: 24px; color: var(--color-text);">📄 <strong>你给客户的：</strong></div>
+          <ul class="comparison-list">
+            <li>同样的技术方案</li>
+            <li>同样的报价（甚至更高）</li>
+            <li><strong>加上：</strong>一份由保险经纪人出具的《项目可保性评估报告》</li>
+            <li><strong>加上：</strong>一份量身定制的保险方案（含营业中断险）</li>
+            <li><strong>加上：</strong>"如果出了问题，保险公司赔"</li>
+          </ul>
+          <div style="margin-bottom: 12px; color: var(--color-text);">💬 <strong>客户心里想的：</strong></div>
+          <div style="font-style: italic; color: var(--color-accent); margin-bottom: 24px;">"这家贵一点，但有保险兜底，出了事有人赔。选这家，睡得着。"</div>
+          <div class="comparison-result">
+            <strong>结果：</strong>溢价成交 → 合理利润 → 高质量施工 → 口碑裂变
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: 合作模式 -->
+  <section class="section" style="background: var(--color-primary-light);">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--green section-tag">灵活合作</div>
+        <h2>三种合作模式，选最适合你的</h2>
+        <p class="section-desc">不管你是大型EPC还是独立居间人，都有适配的合作方式。</p>
+      </div>
+      
+      <div class="cards-grid animate-in">
+        <!-- 模式 A -->
+        <div class="card" style="border-top: 4px solid var(--color-green);">
+          <div class="tag tag--green" style="margin-bottom: 16px;">最轻量</div>
+          <h3 style="margin-bottom: 16px;">单个项目合作</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px; min-height: 80px;">
+            你有一个在谈的项目，想增加签单筹码？把项目资料发给我，我帮你出一份保险方案，你直接带着去投标。
+          </p>
+          <ul style="list-style: none; font-size: 0.9rem; color: var(--color-text);">
+            <li style="margin-bottom: 8px;"><strong>适合：</strong>刚开始尝试保险赋能的工程方</li>
+            <li style="margin-bottom: 8px;"><strong>成本：</strong>不额外收费——保险佣金由保险公司支付</li>
+            <li style="margin-bottom: 8px;"><strong>周期：</strong>3-5个工作日出方案</li>
+          </ul>
+        </div>
+        
+        <!-- 模式 B -->
+        <div class="card" style="border-top: 4px solid var(--color-accent); box-shadow: 0 0 20px rgba(212,168,83,0.1);">
+          <div class="tag tag--accent" style="margin-bottom: 16px;">推荐</div>
+          <h3 style="margin-bottom: 16px;">年度渠道伙伴</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px; min-height: 80px;">
+            成为我的长期渠道伙伴——你的所有项目自动进入"保能"评估体系。我帮你建立标准化的投标保险方案模板，你的每一次投标都带着保险兜底。
+          </p>
+          <ul style="list-style: none; font-size: 0.9rem; color: var(--color-text);">
+            <li style="margin-bottom: 8px;"><strong>适合：</strong>年均项目量3个以上的EPC团队</li>
+            <li style="margin-bottom: 8px;"><strong>额外权益：</strong>专属保险方案模板 + 优先费率 + 案例背书授权</li>
+            <li style="margin-bottom: 8px;"><strong>周期：</strong>一次对接，全年受益</li>
+          </ul>
+        </div>
+        
+        <!-- 模式 C -->
+        <div class="card" style="border-top: 4px solid var(--color-text); background: var(--color-primary);">
+          <div class="tag tag--accent" style="margin-bottom: 16px;">深度绑定</div>
+          <h3 style="margin-bottom: 16px;">联合品牌伙伴</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: 24px; min-height: 80px;">
+            对于头部EPC，我们可以联合打造"保能认证工程"品牌——你的每一个项目都经过独立保险经纪人的风控审核并配套保险方案。这不是一个标签，这是一个竞争壁垒。
+          </p>
+          <ul style="list-style: none; font-size: 0.9rem; color: var(--color-text);">
+            <li style="margin-bottom: 8px;"><strong>适合：</strong>年营收5000万以上的工程公司</li>
+            <li style="margin-bottom: 8px;"><strong>核心价值：</strong>品牌溢价 + 客户信任度飞跃 + 行业话语权</li>
+            <li style="margin-bottom: 8px;"><strong>需要：</strong>深度沟通，定制方案</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: 为什么是我？ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header animate-in">
+        <div class="tag tag--accent section-tag">为什么选我</div>
+        <h2>不只是一个保险经纪人</h2>
+      </div>
+      
+      <div class="cards-grid cards-grid--3 animate-in">
+        <div class="card" style="padding: 32px 24px;">
+          <div style="font-size: 3rem; margin-bottom: 16px;">🔧</div>
+          <h3 style="margin-bottom: 12px;">我懂工程</h3>
+          <p style="color: var(--color-text-secondary); font-size: 0.95rem;">
+            我不是坐在写字楼里翻条款的保险文员。我在光伏供应链里摸爬滚打过，知道什么是好组件、什么是合理报价、什么是靠谱的施工标准。给你做的保险方案，不是照搬模板，是真正匹配你项目实际的。
+          </p>
+        </div>
+        <div class="card" style="padding: 32px 24px;">
+          <div style="font-size: 3rem; margin-bottom: 16px;">🤝</div>
+          <h3 style="margin-bottom: 12px;">我不是你的对手</h3>
+          <p style="color: var(--color-text-secondary); font-size: 0.95rem;">
+            我不做EPC。永远不会跟你抢项目。我的利益和你完全一致——你签的单越多、越大，我的保险业务就越好。我是你的队友，不是竞争者。
+          </p>
+        </div>
+        <div class="card" style="padding: 32px 24px;">
+          <div style="font-size: 3rem; margin-bottom: 16px;">🏛️</div>
+          <h3 style="margin-bottom: 12px;">我背后是明亚</h3>
+          <p style="color: var(--color-text-secondary); font-size: 0.95rem;">
+            明亚保险经纪是全国性持牌保险经纪公司，能对接人保、太保、平安等一百多家主流保险公司。你不需要一家一家去谈——我帮你在整个市场里选最优方案。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: 底部 CTA -->
+  <section class="cta-section">
+    <div class="container animate-in">
+      <h2>下一次投标，带上保险方案</h2>
+      <p>发一份在谈项目的基本信息给我，<br/>3个工作日内，你会收到一份可以直接放进投标书的保险方案。</p>
+      <a href="/contact" class="btn btn--green" style="font-size: 1.1rem; padding: 16px 40px;">获取签单加速方案 →</a>
+      <span class="cta-note">或直接加微信聊：[微信号]</span>
+    </div>
+  </section>
+
+</BaseLayout>
